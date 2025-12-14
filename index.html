@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Componentes UI</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- componente NAV -->
+      <header>
+        <nav>
+          <h1>CodePets</h1>
+          <img src="./open.svg" alt="" class="open" />
+          <ul>
+            <li>Inicio</li>
+            <li>Sobre mi</li>
+            <li>Portafolio</li>
+            <li>Testimonios</li>
+            <li>Contacto</li>
+          </ul>
+        </nav>
+      </header>
+      <section>
+        <div class="content">
+          <!-- componente de botones con animacion -->
+          <div class="btns">
+            <h3>Botones</h3>
+            <button class="btn1">Efecto Hover 1</button>
+            <br>
+            <button class="btn2">Efecto Hover 2</button>
+          </div>
+          <!-- componente de card -->
+          <div class="card-content">
+            <h3 class="title">Trajeta de presentacion</h3>
+            <div class="card">
+              <img src="./assets/img/card1.jpg" alt="img-card" />
+              <div class="card-info">
+                <h3>Componente Card</h3>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Voluptas, quo reprehenderit aspernatur illo eaque laboriosam
+                  nostrum! Minima, assumenda sed facere ea doloremque sapiente
+                  quaerat. Dolorum corrupti sapiente velit cum eligendi.
+                </p>
+                <button>Mas información</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Acordeon -->
+          <div class="content-acordeon">
+            <h3 class="acordoen-title">Componente Acordeon</h3>
+            <div class="acordeon">
+                <div class="acordeon1 ac">
+                    <input type="checkbox" class="check" id="check1">
+                    <div class="info">
+                        <h3>Acordeon 1</h3>
+                        <label for="check1"><img src="./add.svg" alt=""></label>
+                    </div>
+                    <div class="paragraf">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae aliquam eaque ad eveniet error aliquid sapiente, nulla consequatur? Eligendi autem blanditiis amet inventore illo possimus quidem, corporis maiores quos accusamus.</p>
+                    </div>
+                </div>
+                <div class="acordeon2 ac">
+                    <input type="checkbox" class="check" id="check2">
+                    <div class="info">
+                        <h3>Acordeon 2</h3>
+                        <label for="check2"><img src="./add.svg" alt=""></label>
+                    </div>
+                    <div class="paragraf">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae aliquam eaque ad eveniet error aliquid sapiente, nulla consequatur? Eligendi autem blanditiis amet inventore illo possimus quidem, corporis maiores quos accusamus.</p>
+                    </div>
+                </div>
+                <div class="acordeon3 ac">
+                    <input type="checkbox" class="check" id="check3">
+                    <div class="info">
+                        <h3>Acordeon 3</h3>
+                        <label for="check3"><img src="./add.svg" alt=""></label>
+                    </div>
+                    <div class="paragraf">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae aliquam eaque ad eveniet error aliquid sapiente, nulla consequatur? Eligendi autem blanditiis amet inventore illo possimus quidem, corporis maiores quos accusamus.</p>
+                    </div>
+                </div>
+                <div class="acordeon4 ac">
+                    <input type="checkbox" class="check" id="check4">
+                    <div class="info">
+                        <h3>Acordeon 4</h3>
+                        <label for="check4"><img src="./add.svg" alt=""></label>
+                    </div>
+                    <div class="paragraf">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae aliquam eaque ad eveniet error aliquid sapiente, nulla consequatur? Eligendi autem blanditiis amet inventore illo possimus quidem, corporis maiores quos accusamus.</p>
+                    </div>
+                </div>
+                <div class="acordeon5 ac">
+                    <input type="checkbox" class="check" id="check5">
+                    <div class="info">
+                        <h3>Acordeon 5</h3>
+                        <label for="check5"><img src="./add.svg" alt=""></label>
+                    </div>
+                    <div class="paragraf">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae aliquam eaque ad eveniet error aliquid sapiente, nulla consequatur? Eligendi autem blanditiis amet inventore illo possimus quidem, corporis maiores quos accusamus.</p>
+                    </div>
+                </div>
+            </div>
+          </div>
+          
+          <!-- Componente formulario -->
+          <div class="content-formuladio">
+            <h3 class="form-title">Componente Formulario</h3>
+            <form>
+                <input type="text" placeholder="Ingrese su nombre">
+                <input type="email" placeholder="Inrese su correo">
+                <input type="password" placeholder="Ingrese su contraseña">
+                <label for="opt1"> Opcion1
+                    <input type="checkbox">
+                    Opcion2<input type="checkbox">
+                </label>
+                <select name="" id="option">
+                    <option value="option">Escoje una opcion</option>
+                    <option value="option">Ecuador</option>
+                    <option value="option">Siberia</option>
+                    <option value="option">Australia</option>
+                    <option value="option">Nigeria</option>
+                </select>
+                <button>Enviar Mensaje</button>
+            </form>
+          </div>
+          <!-- Modal -->
+          <div class="content-modal">
+            <h3 class="modal-title">Componente Modal</h3>
+            <input type="checkbox" class="check" id="modal">
+            <label for="modal" class="btn-modal">Abrir modal</label>
+            <label for="modal" class="overlay"></label>
+            <div class="modal">
+              <h3 class="title-modal">Componente Modal</h3>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Deleniti voluptate deserunt ipsum consequatur eum accusamus,
+                quaerat, tenetur esse earum architecto odit, tempore nemo
+                corrupti obcaecati odio eos reprehenderit asperiores. Vel.
+              </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
